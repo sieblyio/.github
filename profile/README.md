@@ -43,7 +43,7 @@ The Siebly Hyperliquid SDK for all JavaScript and Node.js ecosystems, built on t
 
 ## Why use Siebly SDKs
 
-- Nearly a decade of reputation with thousands of users, over 4.8 million in downloads!
+- Nearly a decade in production, with over 4.8 million world-wide downloads!
 - Regular (weekly) updates and maintenance
 - Open-source and MIT licensed
 - Complete REST API & WebSocket coverage
