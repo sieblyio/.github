@@ -10,7 +10,7 @@
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-first-3178C6?logo=typescript&logoColor=white)](https://siebly.io)
 
-[Website](https://siebly.io) | [Docs](https://sieblyio.github.io/docs/) | [Blog](https://blog.siebly.io) | [AI skills](https://siebly.io/ai)
+[Website](https://siebly.io) | [Docs](https://docs.siebly.com/) | [Blog](https://blog.siebly.io) | [AI skills](https://siebly.io/ai)
 
 </div>
 
@@ -26,7 +26,7 @@ Open-source (MIT) SDKs for the REST APIs, WebSocket streams and WebSocket APIs o
 npm install @siebly/hyperliquid-api
 ```
 
-The Siebly Hyperliquid SDK for all JavaScript and Node.js ecosystems, built on the same performant architecture as every Siebly SDK. [Read the guide](https://siebly.io/sdk/hyperliquid/javascript) or [view the package](https://www.npmjs.com/package/@siebly/hyperliquid-api).
+The Siebly Hyperliquid SDK for all JavaScript and Node.js ecosystems, built on the same performant architecture as every Siebly SDK. [Read the guide](https://siebly.io/sdk/hyperliquid/javascript), browse the [API docs](https://docs.siebly.com/hyperliquid/) or [view the package](https://www.npmjs.com/package/@siebly/hyperliquid-api).
 
 ## SDKs
 
@@ -58,8 +58,8 @@ The Siebly Hyperliquid SDK for all JavaScript and Node.js ecosystems, built on t
 
 ## Resources
 
-- Website and SDK guides: [siebly.io](https://siebly.io)
-- API reference for every SDK: [sieblyio.github.io/docs](https://sieblyio.github.io/docs/)
+- Website and SDK guides: [siebly.io](https://siebly.io) / [siebly.com](https://siebly.com)
+- API reference for every SDK: [docs.siebly.com](https://docs.siebly.com/)
 - Tutorials and guides: [blog.siebly.io](https://blog.siebly.io/)
 - Runnable examples: [awesome-crypto-examples](https://github.com/sieblyio/awesome-crypto-examples)
 - Agent Skills for AI coding assistants: [siebly.io/ai](https://siebly.io/ai)
